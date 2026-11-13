@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+.dev-server.log
+.dev-server.pid
+.DS_Store
+/freebuff-sites-build/
